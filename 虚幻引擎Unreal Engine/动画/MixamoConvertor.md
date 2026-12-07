@@ -30,3 +30,21 @@
 
 ![400](https://pic-1315225359.cos.ap-shanghai.myqcloud.com/20260322012728.png)
 
+# 通过CR手动添加RootMotion
+
+[[控制绑定 Control Rig]]
+
+![image.png](https://pic-1315225359.cos.ap-shanghai.myqcloud.com/20261020070858.png)
+
+![image.png](https://pic-1315225359.cos.ap-shanghai.myqcloud.com/20261020071145.png)
+
+![image.png](https://pic-1315225359.cos.ap-shanghai.myqcloud.com/20261020071245.png)
+
+![image.png](https://pic-1315225359.cos.ap-shanghai.myqcloud.com/20261020074056.png)
+
+
+![image.png|500](https://pic-1315225359.cos.ap-shanghai.myqcloud.com/20261020074127.png)
+
+![image.png|500](https://pic-1315225359.cos.ap-shanghai.myqcloud.com/20261020074317.png)
+
+![image.png](https://pic-1315225359.cos.ap-shanghai.myqcloud.com/20261020074713.png)
