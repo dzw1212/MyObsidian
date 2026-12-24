@@ -272,3 +272,11 @@ flowchart TD
 
 这种方案可能利用不同模型的能力差异，减少某些共同的判断偏差，但也增加了成本、集成难度和管理复杂度；
 
+# 自动循环取代手动驱动
+
+![image.png|500](https://pic-1315225359.cos.ap-shanghai.myqcloud.com/20261224123124.png)
+
+![image.png](https://pic-1315225359.cos.ap-shanghai.myqcloud.com/20261224123551.png)
+
+*每个并行 agent 在独⽴的 git worktree 中⼯作，物理上避免文件碰撞。是多 agent 并行运行的基础设施前提。*
+
